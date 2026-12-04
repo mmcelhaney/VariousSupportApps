@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attack on Annunaki — Omnibus Cover Gallery & Archive</title>
+  <link href="[suspicious link removed]" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0c10;
+      --card-bg: #14171d;
+      --card-border: #232936;
+      --gold: #c5a059;
+      --gold-glow: rgba(197, 160, 89, 0.35);
+      --cyan: #45f3ff;
+      --cyan-glow: rgba(69, 243, 255, 0.25);
+      --text: #e6e8ec;
+      --text-muted: #8b949e;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Montserrat', sans-serif;
+      line-height: 1.6;
+      background-image: 
+        radial-gradient(circle at 50% 0%, rgba(69, 243, 255, 0.08) 0%, transparent 60%),
+        radial-gradient(circle at 80% 50%, rgba(197, 160, 89, 0.06) 0%, transparent 50%);
+      padding-bottom: 80px;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 30px;
+      border-bottom: 1px solid var(--card-border);
+      background: linear-gradient(180deg, rgba(20, 23, 29, 0.8) 0%, transparent 100%);
+    }
+
+    .badge {
+      display: inline-block;
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      letter-spacing: 2.5px;
+      color: var(--cyan);
+      border: 1px solid var(--cyan);
+      padding: 5px 14px;
+      border-radius: 20px;
+      margin-bottom: 15px;
+      background: rgba(69, 243, 255, 0.05);
+      box-shadow: 0 0 15px var(--cyan-glow);
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 900;
+      letter-spacing: 2px;
+      color: #fff;
+      text-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: var(--gold);
+      font-size: 1.1rem;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .tagline {
+      font-style: italic;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    /* Audio Player Station */
+    .audio-station {
+      max-width: 850px;
+      margin: 40px auto 20px;
+      padding: 20px 28px;
+      background: var(--card-bg);
+      border: 1px solid var(--gold);
+      border-radius: 14px;
+      box-shadow: 0 10px 30px var(--gold-glow);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .audio-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .audio-title {
+      font-family: 'Cinzel', serif;
+      color: #fff;
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .audio-label {
+      color: var(--gold);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-weight: 600;
+    }
+
+    audio {
+      width: 100%;
+      height: 44px;
+      filter: invert(0.9) hue-rotate(170deg);
+      border-radius: 6px;
+    }
+
+    /* Gallery Grid */
+    .container {
+      max-width: 1400px;
+      margin: 40px auto;
+      padding: 0 25px;
+    }
+
+    .section-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.6rem;
+      color: #fff;
+      border-left: 4px solid var(--gold);
+      padding-left: 14px;
+      margin-bottom: 25px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: all 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+      cursor: pointer;
+      position: relative;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: var(--gold);
+      box-shadow: 0 14px 30px var(--gold-glow);
+    }
+
+    .img-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9/16;
+      background: #000;
+      overflow: hidden;
+    }
+
+    .img-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .card:hover .img-wrapper img {
+      transform: scale(1.04);
+    }
+
+    .era-tag {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(11, 12, 16, 0.85);
+      backdrop-filter: blur(8px);
+      color: var(--cyan);
+      border: 1px solid var(--cyan);
+      padding: 4px 10px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      border-radius: 4px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .card-content {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .chapter-num {
+      color: var(--gold);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .card-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.15rem;
+      color: #fff;
+      margin-bottom: 10px;
+      line-height: 1.35;
+    }
+
+    .card-desc {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      line-height: 1.5;
+      flex-grow: 1;
+    }
+
+    /* Lightbox Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 999;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.92);
+      backdrop-filter: blur(10px);
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+    }
+
+    .modal.active { display: flex; }
+
+    .modal-content {
+      max-width: 90vw;
+      max-height: 92vh;
+      border-radius: 8px;
+      border: 2px solid var(--gold);
+      box-shadow: 0 0 40px var(--gold-glow);
+      object-fit: contain;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 25px;
+      right: 35px;
+      color: #fff;
+      font-size: 2.5rem;
+      font-weight: 300;
+      cursor: pointer;
+      transition: color 0.2s;
+    }
+
+    .close-btn:hover { color: var(--gold); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="badge">DARPA • Project Archangel Classified Archive</div>
+    <h1>Attack On Annunaki</h1>
+    <div class="subtitle">The Archangel Protocol — Omnibus Collection</div>
+    <p class="tagline">“To save the future, they must rob the gods of the past.”</p>
+
+    <!-- Embedded Audio Overview -->
+    <div class="audio-station">
+      <div class="audio-header">
+        <span class="audio-title">🎧 Fallen Angels and the Nephilim Invasion</span>
+        <span class="audio-label">Official Audio Overview</span>
+      </div>
+      <audio controls preload="metadata">
+        <source src="Fallen Angels and the Nephilim Invasion.m4a" type="audio/mp4">
+        <source src="fallen_angels_and_the_nephilim_invasion.m4a" type="audio/mp4">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="section-title">
+      <span>Graphic Novel Cover Gallery (Chapters 01 – 13)</span>
+    </div>
+
+    <div class="grid" id="galleryGrid">
+      <!-- Cards dynamically rendered via JavaScript below -->
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="modal" id="imageModal" onclick="closeModal()">
+    <span class="close-btn">&times;</span>
+    <img class="modal-content" id="modalImg" src="">
+  </div>
+
+  <script>
+    const items = [
+      {
+        num: "Chapter 01",
+        title: "The Vanguard and the Five Kings",
+        era: "Present Day • Ground Zero",
+        img: "Chapter_01_Cover.png",
+        desc: "The Vanguard fleet descends over Denver; a 100-foot Nephilim colossus shatters military defenses before a blinding Seraph light pillar executes divine judgment."
+      },
+      {
+        num: "Chapter 02",
+        title: "Project Archangel: The Genesis Clock",
+        era: "Present Day • Cheyenne Mountain",
+        img: "Chapter_02_Cover.png",
+        desc: "Deep inside the bunker, Gabriel projects the 365-day Genesis Clock while Jerusalem security feeds confirm Michael executing the giant Ohya with starfire."
+      },
+      {
+        num: "Chapter 03",
+        title: "The Weight of the World",
+        era: "Present Day • DARPA Vault",
+        img: "Chapter_03_Cover.png",
+        desc: "Unveiling the cast-bronze Benin-faced exosuits and the titanium-shielded Learjet Star-Voyager beneath Archangel Gabriel's starlight manifestation."
+      },
+      {
+        num: "Chapter 04",
+        title: "The Shuruppak Breach: Chronos & 1st Key",
+        era: "2348 BC • Antediluvian Sumer",
+        img: "Chapter_04_Cover.png",
+        desc: "Maya’s supersonic aerial duel with the 200-foot Titanic Nephilim above Noah’s wooden Ark shipyard while securing the holy Garments of Eden."
+      },
+      {
+        num: "Chapter 05",
+        title: "The Babel Anomaly",
+        era: "2200 BC • Ancient Mesopotamia",
+        img: "Chapter_05_Cover.png",
+        desc: "Kaelen shatters tyrant Nimrod's stone mace atop the dark ziggurat summit as celestial lightning fractures human tongues and secures the Second Key."
+      },
+      {
+        num: "Chapter 06",
+        title: "The Memphis Protocol",
+        era: "1600 BC • Dynastic Egypt",
+        img: "Chapter_06_Cover.png",
+        desc: "Maya impales the 10-foot lion-headed demigod Maahes inside the Temple of Set as jackal-masked enforcers breach the inner sanctum."
+      },
+      {
+        num: "Chapter 07",
+        title: "Escape from Knossos: Watcher's Wrath",
+        era: "1450 BC • Minoan Crete",
+        img: "Chapter_07_Cover.png",
+        desc: "A subterranean clash against the feral, bull-hybrid Elioud within the dark Labyrinth of Knossos to claim the freezing fourth Key."
+      },
+      {
+        num: "Chapter 08",
+        title: "The Exosphere Escape",
+        era: "Upper Stratosphere to Orbit",
+        img: "Chapter_08_Cover.png",
+        desc: "Sarah triggers a 300,000-lumen beacon nova; the zero-pressure vacuum of space boils off fallen Watcher Zaqiel’s celestial wings as he reenters."
+      },
+      {
+        num: "Chapter 09",
+        title: "Patala: Siege of the Golden Abyss",
+        era: "1200 BC • Ancient Indus Valley",
+        img: "Chapter_09_Cover.png",
+        desc: "Synchronizing the Fifth Key amid Patala’s golden ruins while Maya's thermal broadsword decapitates a charging polymorphic cobra-hybrid Naga."
+      },
+      {
+        num: "Chapter 10",
+        title: "The Mathematics of Time & 6th Key",
+        era: "800 BC • Ancient Mesoamerica",
+        img: "Chapter_10_Cover.png",
+        desc: "Kaelen and Sarah simultaneously touch the altar in reverse-falling rain, harmonizing the Sixth Key and shattering Jomjael’s localized temporal loop."
+      },
+      {
+        num: "Chapter 11",
+        title: "The Seventh Key of Ground Zero",
+        era: "Post-Flood • Mount Hermon",
+        img: "Chapter_11_Cover.png",
+        desc: "Archangel Michael tears through the roof like a falling star to bind Shemihaza while the Remnant secures the final Watcher Key."
+      },
+      {
+        num: "Chapter 12",
+        title: "The Genesis Frequency",
+        era: "Present Day • Battle for Earth",
+        img: "Chapter_12_Cover.png",
+        desc: "Maya's supersonic Cyclone mecha strike ignites the Seven-Key array, unleashing the Genesis Frequency to turn the Vanguard armada to ash."
+      },
+      {
+        num: "Chapter 13",
+        title: "The Remnant: Shedding the Armor",
+        era: "Sunrise Dawn • Post-War Peace",
+        img: "Chapter_13_Cover.png",
+        desc: "Surrendering their cast-bronze helmets onto the hangar deck at dawn, the Remnant joins hands with Kaelen in profound spiritual prayer and surrender."
+      },
+      {
+        num: "Omnibus Back Cover",
+        title: "The Heist Across Time",
+        era: "Graphic Novel Edition",
+        img: "Attack_on_Annunaki_Back_Cover_v2.png",
+        desc: "The Learjet Star-Voyager plunges into the kaleidoscopic temporal slipstream: 'To save the future, they must rob the gods of the past.'"
+      },
+      {
+        num: "Collector’s Poster",
+        title: "11x17 Illustrated Sourcebook Cover",
+        era: "Omnibus Special Edition",
+        img: "Attack_on_Annunaki_Sourcebook_Cover_11x17.png",
+        desc: "The complete story encapsulated in a single poster: Archangel Michael clashing with the Vanguard above the Ark and the Project Archangel team."
+      }
+    ];
+
+    const grid = document.getElementById('galleryGrid');
+    items.forEach(item => {
+      const card = document.createElement('div');
+      card.className = 'card';
+      card.onclick = () => openModal(item.img);
+      card.innerHTML = `
+        <div class="img-wrapper">
+          <span class="era-tag">${item.era}</span>
+          <img src="${item.img}" alt="${item.title}" loading="lazy" onerror="this.src='[suspicious link removed]';">
+        </div>
+        <div class="card-content">
+          <div class="chapter-num">${item.num}</div>
+          <div class="card-title">${item.title}</div>
+          <div class="card-desc">${item.desc}</div>
+        </div>
+      `;
+      grid.appendChild(card);
+    });
+
+    function openModal(src) {
+      document.getElementById('modalImg').src = src;
+      document.getElementById('imageModal').classList.add('active');
+    }
+
+    function closeModal() {
+      document.getElementById('imageModal').classList.remove('active');
+    }
+  </script>
+</body>
+</html>
