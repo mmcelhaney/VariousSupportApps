@@ -64,19 +64,40 @@
         .tile:hover { transform: translateY(-4px); box-shadow: 0 10px 16px rgba(0, 0, 0, 0.12); }
         .tile img { display: block; width: 100%; height: auto; border-radius: 4px; }
 
-        /* Placeholder for the Audio edition (nothing was in the source document) */
-        .audio-placeholder {
+        /* Audio edition card */
+        .audio-card {
             display: flex;
+            flex-direction: column;
             align-items: center;
             justify-content: center;
+            gap: 14px;
             aspect-ratio: 9 / 16;
-            border: 2px dashed #b7c9da;
             border-radius: 4px;
-            color: #7a8c9c;
-            font-size: 0.95em;
-            padding: 12px;
-            background: #f4f7f9;
+            padding: 20px 16px;
+            box-sizing: border-box;
+            color: #fff;
+            background: linear-gradient(160deg, #1a2b3c 0%, #1565c0 100%);
         }
+        .audio-card p { margin: 0; line-height: 1.5; font-size: 1em; }
+        .audio-label {
+            font-size: 0.75em;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            background: rgba(255, 255, 255, 0.18);
+            padding: 4px 12px;
+            border-radius: 999px;
+        }
+        .audio-btn {
+            display: inline-block;
+            background-color: #fff;
+            color: #1565c0;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 18px;
+            border-radius: 6px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .audio-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25); }
 
         .coming { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 40px; }
         .badge {
@@ -114,7 +135,7 @@
 
         <div class="card">
             <div class="hero">
-                <img src="AttackOnAnnunaki_banner.jpg" alt="Attack On Annunaki, Chapter 1: The Vanguard and the Five Kings. Comic art showing Maya's team fighting armored figures before a ziggurat.">
+                <img src="1781729855867.png" alt="Attack On Annunaki, Chapter 1: The Vanguard and the Five Kings. Comic art showing Maya's team fighting armored figures before a ziggurat.">
             </div>
             <div class="card-body synopsis">
                 <h1>Attack On Annunaki: The Archangel Protocol</h1>
@@ -125,25 +146,29 @@
         </div>
 
         <div class="section-head">
-            <h2>Omnibus Gallery Overview</h2>
+            <h2><a href="index.html">Omnibus Gallery Overview</a></h2>
             <p>Experience the Story in Three Ways</p>
         </div>
 
         <div class="gallery">
             <div class="tile">
-                <div class="audio-placeholder"><!-- Audio embed or link goes here -->Audio player or link goes here</div>
+                <div class="audio-card">
+                    <span class="audio-label">Now Live</span>
+                    <p>Attack On Annunaki is now streaming on the Pocket FM app.</p>
+                    <a class="audio-btn" href="https://pocketfm.onelink.me/2IE7/jqh34zu9" target="_blank" rel="noopener noreferrer">Listen on Pocket FM</a>
+                </div>
                 <h3>Audio</h3>
             </div>
             <div class="tile">
-                <img src="AttackOnAnnunaki_novel.jpg" alt="Attack on Annunaki novel cover: an armored woman with a glowing sword stands before a towering pale giant." loading="lazy">
+                <img src="Attack_on_Annunaki_Book_Cover.png" alt="Attack on Annunaki novel cover: an armored woman with a glowing sword stands before a towering pale giant." loading="lazy">
                 <h3>Novel</h3>
             </div>
             <div class="tile">
-                <img src="AttackOnAnnunaki_comic.jpg" alt="Attack on Annunaki comic cover, Chapter 1: The Vanguard and the Five Kings, featuring Maya, Heart of the Vanguard." loading="lazy">
+                <img src="1781729837556.png" alt="Attack on Annunaki comic cover, Chapter 1: The Vanguard and the Five Kings, featuring Maya, Heart of the Vanguard." loading="lazy">
                 <h3>Comic</h3>
             </div>
             <div class="tile">
-                <img src="AttackOnAnnunaki_collectors.jpg" alt="Attack on Annunaki: The Archangel Protocol Illustrated Sourcebook, 11x17 collector's edition cover." loading="lazy">
+                <img src="Attack_on_Annunaki_Sourcebook_Cover_11x17.png" alt="Attack on Annunaki: The Archangel Protocol Illustrated Sourcebook, 11x17 collector's edition cover." loading="lazy">
                 <h3>Illustrated &amp; Annotated Collector’s Edition</h3>
             </div>
         </div>
@@ -154,7 +179,7 @@
         </div>
 
         <div class="footer">
-            <a class="home-btn" href="index.html">Return to Home Page</a>
+            <a class="home-btn" href="./index.html">Return to Home Page</a>
         </div>
 
     </div>
